@@ -15,7 +15,7 @@ The business faced inefficiencies in lead management workflows, resulting in del
 - Power BI (for reporting)
 
 ## 🔹 Process Flow
-![alt](url) ![alt](https://drive.google.com/file/d/1V9cdmYTyzTvzzTrc4PtGOw-zwzrvnuSu/view?usp=drive_link)
+![Process Flow](process_flow.png.png)
 
 The workflow includes lead capture, validation, assignment, and conversion tracking.
 
