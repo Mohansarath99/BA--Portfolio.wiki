@@ -20,7 +20,7 @@ The business faced inefficiencies in lead management workflows, resulting in del
 The workflow includes lead capture, validation, assignment, and conversion tracking.
 
 ## 🔹 Dashboard
-![alt](url)![alt](https://drive.google.com/file/d/1Q2xqiEFsWT3qHyZN3i3wZkdpHi1-0ilL/view?usp=drive_link)
+![Dashboard](dashboard.png)
 
 The dashboard provides visibility into lead performance, conversion rates, and operational KPIs.
 
