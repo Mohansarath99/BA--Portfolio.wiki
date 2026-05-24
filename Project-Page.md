@@ -15,12 +15,12 @@ The business faced inefficiencies in lead management workflows, resulting in del
 - Power BI (for reporting)
 
 ## 🔹 Process Flow
-![Process Flow](process_flow.png.png)
+![alt](https://github.com/Mohansarath99/BA--Portfolio/blob/main/process_flow.png.png)
 
 The workflow includes lead capture, validation, assignment, and conversion tracking.
 
 ## 🔹 Dashboard
-![Dashboard](dashboard.png)
+![alt](https://github.com/Mohansarath99/BA--Portfolio/blob/main/dashboard.png)
 
 The dashboard provides visibility into lead performance, conversion rates, and operational KPIs.
 
